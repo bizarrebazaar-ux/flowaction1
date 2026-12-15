@@ -103,7 +103,7 @@ object Store {
         val arr = JSONArray()
         gestures.forEach { g ->
             val pts = JSONArray()
-            g.points.forEach { pts.addJSONArray(JSONArray().put(it.first.toDouble()).put(it.second.toDouble())) }
+            g.points.forEach { pts.put(JSONArray().put(it.first.toDouble()).put(it.second.toDouble())) }
             arr.put(JSONObject().apply {
                 put("id", g.id); put("name", g.name); put("actionId", g.actionId); put("points", pts)
             })

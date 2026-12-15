@@ -274,7 +274,7 @@ class MainActivity : AppCompatActivity() {
                 setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
                     override fun onProgressChanged(sb: SeekBar?, p: Int, fromUser: Boolean) { onChange(p + min) }
                     override fun onStartTrackingTouch(sb: SeekBar?) {}
-                    override fun stopTrackingTouch(sb: SeekBar?) {}
+                    override fun onStopTrackingTouch(sb: SeekBar?) {}
                 })
             })
         }
