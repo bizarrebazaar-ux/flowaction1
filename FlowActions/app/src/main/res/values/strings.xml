@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlowActions</string>
+    <string name="accessibility_label">FlowActions Gestures</string>
+
+    <!-- Home -->
+    <string name="tab_actions">Azioni</string>
+    <string name="tab_gestures">Gesti</string>
+    <string name="tab_settings">Impostazioni</string>
+
+    <string name="enable_accessibility">Attiva servizio di accessibilità</string>
+    <string name="enable_overlay">Consenti overlay (disegna sopra altre app)</string>
+    <string name="status_enabled">Attivo</string>
+    <string name="status_disabled">Non attivo</string>
+
+    <string name="edge_left">Sinistro</string>
+    <string name="edge_right">Destro</string>
+    <string name="edge_both">Entrambi</string>
+
+    <string name="add_quick_action">Aggiungi azione rapida</string>
+    <string name="action_app">App</string>
+    <string name="action_website">Sito web</string>
+    <string name="action_system">Azione di sistema</string>
+
+    <string name="drawer_hint">Trascina dal bordo per aprire il drawer</string>
+
+    <!-- Azioni di sistema -->
+    <string name="act_back">Indietro</string>
+    <string name="act_home">Home</string>
+    <string name="act_recents">Recenti</string>
+    <string name="act_notifications">Notifiche</string>
+    <string name="act_quick_settings">Quick Settings</string>
+    <string name="act_screenshot">Screenshot</string>
+    <string name="act_lock">Blocca schermo</string>
+    <string name="act_scroll_up">Scorri su</string>
+    <string name="act_scroll_down">Scorri giù</string>
+    <string name="act_swipe_left">Swipe sinistra</string>
+    <string name="act_swipe_right">Swipe destra</string>
+    <string name="act_power">Menu alimentazione</string>
+    <string name="act_split">Schermo diviso</string>
+    <string name="act_rotate">Rotazione auto</string>
+    <string name="empty_clipboard">Vuoto — copia qualcosa e apparirà qui.</string>
+    <string name="notif_title">FlowActions attivo</string>
+    <string name="notif_text">Trascina dal bordo per aprire il drawer</string>
+    <string name="toast_copied">Copiato</string>
+    <string name="toast_need_accessibility">Attiva il servizio di accessibilità</string>
+    <string name="dialog_choose_app">Scegli app</string>
+    <string name="dialog_new_site">Nuovo sito</string>
+    <string name="dialog_system_action">Azione di sistema</string>
+    <string name="hint_url">https://…</string>
+    <string name="btn_ok">OK</string>
+    <string name="section_status">Stato</string>
+    <string name="status_accessibility">Accessibilità</string>
+    <string name="status_overlay_perm">Overlay</string>
+    <string name="section_edge">Bordo e drawer</string>
+    <string name="seek_handle_pos">Posizione maniglione</string>
+    <string name="seek_handle_size">Dimensione maniglione (dp)</string>
+    <string name="seek_drawer_height">Altezza drawer (%)</string>
+    <string name="seek_drawer_opacity">Opacità drawer (%)</string>
+    <string name="section_clipboard">Cronologia appunti</string>
+    <string name="section_overlay_service">Servizio overlay</string>
+    <string name="btn_stop_overlay">Ferma drawer a bordo</string>
+    <string name="btn_start_overlay">Avvia drawer a bordo</string>
+    <string name="btn_add_app">+ App</string>
+    <string name="btn_add_site">+ Sito web</string>
+    <string name="btn_add_system">+ Azione di sistema</string>
+</resources>
